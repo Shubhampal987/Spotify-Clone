@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.css" integrity="sha512-Z0kTB03S7BU+JFU0nw9mjSBcRnZm2Bvm0tzOX9/OuOuz01XQfOpa0w/N9u6Jf2f1OAdegdIPWZ9nIZZ+keEvBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="./assets/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital:wght@300,400,590,600,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option">
+                    <i class="fa-solid fa-house"></i>
+                    <img src="./assets/home.svg"><span>Home</span>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <img src="./assets/search.svg"><span>Search</span>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option">
+                        <img src="./assets/library_icon.png">
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-box">
+                    <div class="box">
+                        <div class="box-p1">Create your first playlist</div>
+                        <div class="box-p2">It's easy,we'll help you</div>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <div class="box-p1">Let's find some podcasts to follow</div>
+                        <div class="box-p2">We'll keep you updated on new episodes</div>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="./assets/backward_icon.png">
+                    <img src="./assets/forward_icon.png" class="hide">
+                    <button class="badge nav-item hide">Premium</button>
+                    <button class="badge nav-item hide">Support</button>
+                    <button class="badge nav-item hide">Download</button>
+                </div>
+                <div class="sticky-nav-options">
+                     <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down" style="margin-right:5px;"></i>Install App</button>
+                     <i class="fa-regular fa-user nav-item"></i>
+                     <button class="badge nav-item hide">Sign up</button>
+                     <button class="badge nav-item hide login">Log in</button>
+                </div>
+
+            </div>
+
+                <h2>Trending songs</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="assets/Aeroplane.jpg">
+                        <p class="card-title">Aeroplane-From "Think Indie"</p>
+                        <p class="card-info">Paal Dabba</p>
+                    </div>
+                     <div class="card">
+                        <img src="assets/Ranjha.jpg">
+                        <p class="card-title">Ranjha</p>
+                        <p class="card-info">Noor Chahal</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Kangana Tera Ni.jpg">
+                        <p class="card-title">Kangana Tera Ni</p>
+                        <p class="card-info">Abeer Arora</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Ek Din Pyaar.jpg">
+                        <p class="card-title">Ek Din Pyaar</p>
+                        <p class="card-info">MC STAN</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Vellichudare.jpg">
+                        <p class="card-title">Vellichudare(From "Irandu Vaanam")</p>
+                        <p class="card-info">Dhibu Ninan Thomas,Kapil Kapilan,Madrashe</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Tere Liye.jpg">
+                        <p class="card-title">Tere Liye</p>
+                        <p class="card-info">Sachin Gupta,Atif Aslam,Shreya Ghoshal,Sameer Anjaan</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Naina Banjare.jpg">
+                        <p class="card-title">Naina Banjare</p>
+                        <p class="card-info">Arijit Singh</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Tu Keh De Toh.jpg">
+                        <p class="card-title">Tu Keh De Toh(From "Call Me Bae-Season 2")</p>
+                        <p class="card-info">Anuv Jain</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Old Money.jpg">
+                        <p class="card-title">Old Money</p>
+                        <p class="card-info">Khasa Aala Chahar,Manya Yadav</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Paaro.jpg">
+                        <p class="card-title">Paaro</p>
+                        <p class="card-info">Aditya Rikhari</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Pasoori.jpg">
+                        <p class="card-title">Pasoori</p>
+                        <p class="card-info">Shae Gill,Ali Sethi</p>
+                    </div>
+                </div>
+
+                <h2>Popular artists</h2>
+                <div class="artist-row">
+                    <div class="artist">
+                        <img src="assets/Pritam.jpg">
+                        <p class="card-title">Pritam</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/A.R. Rahman1.jpg">
+                        <p class="card-title">A.R. Rahman</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Arijit Singh1.jpg">
+                        <p class="card-title">Arijit Singh</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Vishal-Shekhar.jpg">
+                        <p class="card-title">Vishal-Shekhar</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                     <div class="artist">
+                        <img src="assets/Atif Aslam1.jpg">
+                        <p class="card-title">Atif Aslam</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Shubh1.jpg">
+                        <p class="card-title">Shubh</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Udit Narayan1.jpg">
+                        <p class="card-title">Udit Narayan</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Yo Yo Honey Singh1.jpg">
+                        <p class="card-title">Yo Yo Honey Singh</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Shreya Ghoshal1.jpg">
+                        <p class="card-title">Shreya Ghoshal</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Jasleen Royal1.jpg">
+                        <p class="card-title">Jasleen Royal</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                     <div class="artist">
+                        <img src="assets/Amit Trivedi1.jpg">
+                        <p class="card-title">Amit Trivedi</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Sachet-Parampara.jpg">
+                        <p class="card-title">Sachet-Parampara</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                    <div class="artist">
+                        <img src="assets/Alka Yagnik.jpg">
+                        <p class="card-title">Alka Yagnik</p>
+                        <p class="card-info">Artist</p>
+                    </div>
+                </div>
+                <h2>Popular albums and singles</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="assets/Aashiqui 2.jpg">
+                        <p class="card-title">Aashiqui 2</p>
+                        <p class="card-info">Mithoon,Ankit Tiwari,Jeet Gannguli</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Best of Romance.jpg">
+                        <p class="card-title">Best of Romance:Atif Aslam </p>
+                        <p class="card-info">Atif Aslam,Pritam,Sachin Gupta</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Finding Her.jpg">
+                        <p class="card-title">Finding Her</p>
+                        <p class="card-info">Kushagra,Bharath,Saaheal</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Jab We Met.jpg">
+                        <p class="card-title">Jab We Met</p>
+                        <p class="card-info">Pritam,Irshad Kamil,Sandesh Shandilya</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Making Memories.jpg">
+                        <p class="card-title">Making Memories</p>
+                        <p class="card-info">Karan Aujla,Ikky</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Raanjhan.jpg">
+                        <p class="card-title">Raanjhan(From "Do Patti")</p>
+                        <p class="card-info">Sachet-Parampara,Parampara Tandon,Kausar Munir</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Sanam Teri Kasam.jpg">
+                        <p class="card-title">Sanam Teri Kasam(Original Motion Picture Soundtrack)</p>
+                        <p class="card-info">Himesh Reshammiya,Sameer Anjaan,Subrat Sinha,Shabbir Ahmed</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Kabir Singh.jpg">
+                        <p class="card-title">Kabir Singh</p>
+                        <p class="card-info">Sachet-Parampara,Vishal Mishra,Mithoon</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Yeh Jawaani Hai Deewani.jpg">
+                        <p class="card-title">Yeh Jawaani Hai Deewani</p>
+                        <p class="card-info">Pritam</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Ultimate Love Songs.jpg">
+                        <p class="card-title">Ultimate Love Songs-Arijit Singh</p>
+                        <p class="card-info">Arijit Singh</p>
+                    </div>
+                </div>
+
+
+                <h2>Popular Radio</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="assets/Arijit Singh.jpg">
+                        <p class="card-title">With Guru Randhawa, Harrdy Sandhu, Vishal-Shekhar and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Yo Yo Honey Singh.jpg">
+                        <p class="card-title">With Jeet Gannguli, Pritam, Vishal-Shekhar and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Diljit Dosanjh.jpg">
+                        <p class="card-title">With Karan Aujla, Shubh, AP Dhillon and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Shreya Ghoshal.jpg">
+                        <p class="card-title">With Vishal-Shekhar, Sachin-Jigar, A.R. Rahman and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Sidhu Moose Wala.jpg">
+                        <p class="card-title">With Shubh, Sharry Mann, Sunny Malton and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/A.R. Rahman.jpg">
+                        <p class="card-title">With Hariharan, Anirudh Ravichander, Srinivas and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/shubh.jpg">
+                        <p class="card-title">With AP Dhillon, Navaan Sandhu, JERRY and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Lata Mangeshkar.jpg">
+                        <p class="card-title">With Mukesh, Mohammed Rafi, Manna Dey and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/G. V. Prakash.jpg">
+                        <p class="card-title">With Anirudh Ravichander, Sai Abhyankkar, Sean Roldan and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/Kishore Kumar.jpg">
+                        <p class="card-title">With Mukesh, Mohammed Rafi, Kalyanji-Anandji and more</p>
+                    </div>
+                </div>
+
+                <h2>Featured Charts</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="assets/card5img.jpeg">
+                        <p class="card-title">Top Songs Global</p>
+                        <p class="card-info">Your daily updates of the most played...</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/card6img.jpeg">
+                        <p class="card-title">Top Songs India</p>
+                        <p class="card-info">Your daily updates of the most played...</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/card1img.jpeg">
+                        <p class="card-title">Top 50-GLOBAL</p>
+                        <p class="card-info">Your daily updates of the most played...</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/top 50 india.png">
+                        <p class="card-title">Top 50-INDIA</p>
+                        <p class="card-info">Your daily update of the most played tracks right now - India.</p>
+                    </div>
+                </div>
+                <div class="footer">
+                    <div class="line"></div>
+                </div>
+        </div>
+        <div class="music-player">
+            <div class="album"></div>
+            <div class="player">
+                <div class="player-controls">
+                    <img src="./assets/player_icon1.png" class="player-control-icon">
+                    <img src="./assets/player_icon2.png" class="player-control-icon">
+                    <img src="./assets/player_icon3.png" class="player-control-icon" style="opacity:1;height:2rem">
+                    <img src="./assets/player_icon4.png" class="player-control-icon">
+                    <img src="./assets/player_icon5.png" class="player-control-icon">
+
+                </div>
+                <div class="progress-bar">
+                    <span class="curr-time">00:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar">
+                    <span class="tot-time">3:33</span>
+                </div>
+            </div>
+            <div class="controls"></div>
+        </div>
+    </div>
+</body>
+</html>
