@@ -1,6 +1,8 @@
 # Spotify Clone
 A Spotify-inspired music home page built with **HTML** and **CSS**. I made this project to practise web page layout and styling.
 
+**Live website:** https://shubhampal987.github.io/Spotify-Clone/
+
 ## Features
 - Sidebar with Home, Search and Your Library
 - Trending songs, artists, albums, radio and charts sections
